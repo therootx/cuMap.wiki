@@ -4,6 +4,4 @@ Welcome to **cuMap** - the open-source, indoor navigation platform for Android
 
 This wiki is the main source of documentation.
 
-## Quick navigation
-
 
