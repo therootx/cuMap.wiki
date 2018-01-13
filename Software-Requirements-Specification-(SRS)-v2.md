@@ -126,7 +126,7 @@ Exception Path
 Select  
 Select use case is shown in Figure 5.
 
-![Fig5](https://github.com/therootx/cuMap/blob/img/Fig5-SRSv2.png)
+![Fig5](https://github.com/therootx/cuMap/blob/img/Fig5--SRSv2.png)
  
 Brief Description: User can select place where he/she wants to go. 
 
