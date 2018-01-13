@@ -123,8 +123,8 @@ Exception Path
 1.	Wi-Fi signals cannot found and location cannot be determined.
 2.	The list of first positions becomes active.
 
-Search  
-Search use case is shown in Figure 5.
+Select  
+Select use case is shown in Figure 5.
 
 ![Fig5](https://github.com/therootx/cuMap/blob/img/Fig5-SRSv2.png)
  
